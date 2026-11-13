@@ -26,7 +26,7 @@ VoidClear 将定时清扫和公共垃圾箱放在同一套流程里：管理员�
 - Paper / Folia 1.21.4+，Java 21+。
 - SQLite 或 MySQL。
 - PlaceholderAPI 是可选依赖，用于向其他插件提供变量。
-- 当前正式版本：**3.1.0**；实服验证 Paper 1.21.7、Folia 1.21.8，分别连接 SQLite 与 MySQL 5.7。
+- 当前正式版本：**3.1.1**；实服验证 Paper 1.21.7、Folia 1.21.8，分别连接 SQLite 与 MySQL 5.7。
 
 ## 阅读导航
 
